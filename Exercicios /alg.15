@@ -1,0 +1,11 @@
+Algoritmo "alg.15"
+Var
+   horas: inteiro
+   dias, salario: real
+Inicio
+   Escreva("Informe o n° de dias trabalhados durante o mes: ")
+   leia(dias)
+   salario <- 8 * 25 * dias
+   Escreva("O salario do funcionário deve ser: R$", salario)
+
+FimAlgoritmo
