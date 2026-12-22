@@ -1,0 +1,18 @@
+Algoritmo "alg.10"
+Var
+ largura: real
+ altura: real
+ area: real
+ tinta: real
+
+Inicio
+   Escreva("Digite a largura da parede: ")
+   Leia(largura)
+   Escreva("Digite a altura da parede: ")
+   Leia(altura)
+   area <- largura * altura
+   tinta <- area / 2
+   Escreval("A dimensão é de {", largura ," } x {", altura," } e sua area é ", area,"m²")
+   Escreval("Será preciso de ", tinta,"l de tinta")
+
+Fimalgoritmo
