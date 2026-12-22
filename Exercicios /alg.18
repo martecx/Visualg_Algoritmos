@@ -1,0 +1,15 @@
+Algoritmo "alg.18"
+
+Var
+   nascimento,idade: inteiro
+
+Inicio
+   Escreva("Em que ano você nasceu? ")
+   Leia(nascimento)
+   Idade <- 2026 - nascimento
+   Se (idade >= 18) entao
+      Escreva("Você tem", idade," anos, portanto, DEVE votar")
+   senao
+      Escreva("Você tem", idade," anos, não DEVE votar")
+   FimSe
+Fimalgoritmo
