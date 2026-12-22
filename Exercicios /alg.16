@@ -1,0 +1,13 @@
+Algoritmo "alg.16"
+Var
+    cigarroDiario, anosFumados, diasPerdidos : real
+
+Inicio
+   Escreva("Qual a quantidade de cigarros fumados por dia? ")
+   Leia(cigarroDiario)
+   Escreva("Por quantos anos já fumou? ")
+   Leia(anosFumados)
+   diasPerdidos <- (cigarroDiario * 10 * 365 * anosFumados) / (60 * 24)
+   EscrevaL("Até o momento voce já perdeu ", diasPerdidos:1:0," dias de vida")
+   Escreva("Se atente ao uso do cigarro!")
+FimAlgoritmo
