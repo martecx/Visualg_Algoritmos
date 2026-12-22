@@ -1,0 +1,9 @@
+Algoritmo "alg.12"
+Var
+  preco, precopromocional: real
+Inicio
+   Escreva("Informe o preço do produto: R$")
+   Leia(preco)
+   precopromocional <- preco - preco * 5/100
+ Escreva("O preço com desconto de 5% aplicado será de: R$", precopromocional)
+FimAlgoritmo
