@@ -1,0 +1,20 @@
+Algoritmo "alg.17"
+
+Var
+   velocidade, multa: real
+
+Inicio
+   Escreva("Qual a velocidade do carro? ")
+   Leia(velocidade)
+   Se (velocidade > 80) entao
+      EscrevaL("")
+      EscrevaL("Voce foi multado por estar acima de 80km/h")
+      multa <- (velocidade - 80) * 5
+      EscrevaL("O valor da multa é de R$", multa:1:2)
+      EscrevaL("")
+   senao
+      EscrevaL("")
+      Escreva("Voce está abaixo do limite de velocidade")
+      EscrevaL("")
+   FimSe
+FimAlgoritmo
