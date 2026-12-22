@@ -1,0 +1,23 @@
+Algoritmo "alg.19"
+
+Var
+   nome: caractere
+   nota1, nota2, media: real
+
+Inicio
+   Escreva("Aluno(a): ")
+   Leia(nome)
+   Escreva("Primeira Nota: ")
+   Leia(nota1)
+   Escreva("Segunda Nota: ")
+   Leia(nota2)
+   media <- (nota1 + nota2)/2
+   EscrevaL("A media de ", nome ," foi: ", media)
+
+   Se (media >= 7.0) entao
+      Escreva("Bom aproveitamento")
+   senao
+      Escreva("Mau aproveitamento")
+   Fimse
+
+Fimalgoritmo
