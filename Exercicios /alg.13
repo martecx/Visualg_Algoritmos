@@ -1,0 +1,10 @@
+Algoritmo "alg.13"
+Var
+  salario, novosalario: real
+Inicio
+   Escreva("Informe o salário do funcionário: R$")
+   Leia(salario)
+   novosalario <- salario + (salario * 15/100)
+   Escreval("Com a aplicação do aumento de 15%")
+   Escreval("O funcionário passará a receber: R$", novosalario)
+FimAlgoritmo
