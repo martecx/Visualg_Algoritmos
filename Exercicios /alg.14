@@ -1,0 +1,13 @@
+Algoritmo "alg.14"
+Var
+ Km, precototal: real
+ Dias: inteiro
+ 
+Inicio
+  Escreva("Quantos km o carro percorreu? ")
+  Leia(Km)
+  Escreva("Por quantos dias o carro ficou alugado? ")
+  Leia(Dias)
+  precototal <- (Km*0.20) + (Dias*90)
+  Escreval("O preço total a pagar é: R$", precototal)
+FimAlgoritmo
