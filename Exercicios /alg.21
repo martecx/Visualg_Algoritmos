@@ -1,0 +1,12 @@
+Algoritmo "alg.21"
+Var
+   ano: inteiro
+Inicio
+   Escreva("Digite o ano: ")
+   Leia(ano)
+   Se (ano % 4 = 0) e (ano % 100 <> 0) ou (ano % 400 = 0) entao
+       Escreva(ano," é um ano bissexto")
+   senao
+       Escreva(ano," não é um ano bissexto")
+   Fimse
+FimAlgoritmo
