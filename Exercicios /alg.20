@@ -1,0 +1,11 @@
+Algoritmo "alg.20"
+Var
+   N: inteiro
+Inicio
+   Escreva("Digite um número: ")
+   Leia(N)
+   Se (N%2 = 0) entao
+      EscrevaL(N, " é PAR")
+   senao
+      Escreval(N, " é IMPAR")
+FimAlgoritmo
