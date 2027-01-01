@@ -1,0 +1,21 @@
+Algoritmo "alg.22"
+Var
+   ano_nasc, idade, alistamento: inteiro
+Inicio
+   Escreva("Ano de nascimento: ")
+   Leia(ano_nasc)
+   idade <- 2026 - ano_nasc
+   alistamento <- idade - 18
+   Se (idade > 18) entao
+      Escreva("Já se passaram ", alistamento," ano(s) da idade de alistar")
+   Senao
+      Se (idade < 18) entao
+         alistamento <- 18 - idade
+         Escreva("Faltam", alistamento," ano(s), para você se alistar")
+      Senao
+         Se (idade = 18) entao
+            Escreva("Você deve se alistar este ano")
+         Fimse
+      Fimse
+   Fimse
+FimAlgoritmo
