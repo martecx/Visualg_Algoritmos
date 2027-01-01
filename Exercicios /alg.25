@@ -1,0 +1,18 @@
+Algoritmo "alg.25"
+
+Var
+   s1,s2,s3: real
+
+Inicio
+   Escreva("!° Segmento de reta: ")
+   Leia(s1)
+   Escreva("2° Segmento de reta: ")
+   Leia(s2)
+   Escreva("3° Segmento de reta: ")
+   Leia(s3)
+   Se (s1 + s2 > s3) ou (s2 + s3 > s1) ou (s3 + s1 > s2) entao
+      Escreva("Os segmentos PODEM formar um Triangulo")
+   Senao
+      Escreva("Os segmentos NÃO PODEM forma um Triangulo")
+   FimSe
+FimAlgoritmo
