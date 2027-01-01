@@ -1,0 +1,17 @@
+Algoritmo "alg.24"
+
+Var
+   distancia, passagem: real
+
+Inicio
+   Escreva("Qual distancia em Km deseja percorrer? ")
+   Leia(distancia)
+   Se (distancia <= 200) entao
+      passagem <- distancia * 0.50
+   Senao
+      Se (distancia > 200) entao
+         passagem <- distancia * 0.45
+      FimSe
+   FimSe
+   Escreva("O preço da passagem será de: R$", passagem)
+FimAlgoritmo
