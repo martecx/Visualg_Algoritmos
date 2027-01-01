@@ -1,0 +1,28 @@
+Algoritmo "alg.23"
+
+Var
+   nome, sexo: caractere
+   M, F: caractere
+   valor, novovalor: real
+
+Inicio
+   EscrevaL("Promoção do Dia das Mulheres!")
+   EscrevaL("Faça o Cadastro para receber seu desconto")
+   Escreva("Nome: ")
+   Leia(nome)
+   Escreva("Sexo: [M/F] ")
+   Leia(sexo)
+   Escreva("Valor Total da compra: R$")
+   Leia(valor)
+   Se (sexo = "M") entao
+      novovalor <- valor - (valor * 5/100)
+      Escreva("O valor com desconto aplicado ")
+      Escreva("foi de R$", novovalor)
+   Senao
+      Se (sexo = "F") entao
+         novovalor <- valor - (valor * 13/100)
+         Escreva("O valor com desconto aplicado ")
+         Escreva("foi de R$", novovalor)
+      FimSe
+   FimSe
+Fimalgoritmo
